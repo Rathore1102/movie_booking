@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinePlex - Premium Movie Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">CinePlex</div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#movies">Movies</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Experience Movies Like Never Before</h1>
+        <p>Book the best seats for the latest blockbusters at CinePlex.</p>
+    </section>
+
+    <div class="container" id="movies">
+        <h2 class="section-title">Now Showing</h2>
+        <div class="movies-grid" id="movies-grid-container">
+            <!-- Movies will be inserted here via JS -->
+            <div style="color: grey; text-align: center; grid-column: 1/-1;">Loading movies...</div>
+        </div>
+    </div>
+
+    <!-- Script to load movies -->
+    <script src="script.js"></script>
+    <script>
+        // Inline init for index page specific functionality if needed, but keeping logic in script.js is cleaner.
+        document.addEventListener('DOMContentLoaded', () => {
+            loadMovies();
+        });
+    </script>
+</body>
+
+</html>
